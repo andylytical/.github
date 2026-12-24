@@ -1,2 +1,11 @@
 # .github
-Special profile readme repository andylytical/.github is a ✨special ✨ repository that you can use to add a README.md to your public profile, visible to anyone. Make sure it’s public and initialize it with a README in the profile directory to get started.
+Special profile readme repository andylytical/.github is a ✨special ✨ repository
+that can be used to provide default files:
+* CONTRIBUTING.md
+* SECURITY.md
+* CODE_OF_CONDUCT.md
+* SUPPORT.md
+* GOVERNANCE.md
+* FUNDING.yml
+* issue templates
+* pull request template
